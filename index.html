@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Market 24/7 HUD</title>
+    <link rel="shortcut icon" href="./img/logo-ug.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="hud-container">
+      <main class="market-section">
+        <header class="market-header">
+          <div class="brand">
+            <div class="brand-icon"><i class="fa-solid fa-store"></i></div>
+            <div class="brand-text">
+              <h1>Market 24/7</h1>
+              <p>Underground Romania Project - Made By Andrew</p>
+            </div>
+          </div>
+          <div class="categories">
+            <button class="category-btn active" data-category="all">
+              <i class="fa-solid fa-layer-group"></i>
+              <div class="cat-text">
+                <span>Category</span>
+                <strong>All items</strong>
+              </div>
+            </button>
+            <button class="category-btn" data-category="food">
+              <i class="fa-solid fa-burger"></i>
+              <div class="cat-text">
+                <span>Category</span>
+                <strong>Food</strong>
+              </div>
+            </button>
+            <button class="category-btn" data-category="drinks">
+              <i class="fa-solid fa-bolt"></i>
+              <div class="cat-text">
+                <span>Category</span>
+                <strong>Drinks</strong>
+              </div>
+            </button>
+            <button class="category-btn" data-category="tools">
+              <i class="fa-solid fa-screwdriver-wrench"></i>
+              <div class="cat-text">
+                <span>Category</span>
+                <strong>Tools</strong>
+              </div>
+            </button>
+            <button class="category-btn" data-category="others">
+              <i class="fa-solid fa-box-open"></i>
+              <div class="cat-text">
+                <span>Category</span>
+                <strong>Others</strong>
+              </div>
+            </button>
+            <button class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+          </div>
+        </header>
+        <!-- Va multumesc frumos pentru oportunitateeeeee <3 sper sa va place ce am facut! -->
+        <div class="product-grid" id="product-grid"></div>
+      </main>
+
+      <aside class="cart-section">
+        <div class="cart-header">
+          <div class="cart-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+          <div class="cart-text">
+            <h2>Shopping Cart</h2>
+            <p>Underground Romania Project - Made By Andrew</p>
+          </div>
+        </div>
+
+        <div class="cart-items" id="cart-items"></div>
+
+        <div class="cart-footer">
+          <div class="total-price">
+            <div class="currency-icon">$</div>
+            <div class="price-text">
+              <span>Total Price</span>
+              <strong id="total-amount">$ 0</strong>
+            </div>
+          </div>
+          <div class="payment-buttons">
+            <button class="pay-btn">Pay by Cash</button>
+            <button class="pay-btn">Pay by Card</button>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
